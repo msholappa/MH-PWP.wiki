@@ -51,9 +51,6 @@ A list of all resourcess. Each resource should include its URL, a short descript
 </details>
 
 ---
-
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-
 NOTE: url-prefix "/api is omitted here for clarity reasons.
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
