@@ -131,7 +131,10 @@ Table ApiKey
 |admin|boolean|True or False|1 = admin-only-key, 0 =  normal key|-|-|
 |event|object|Object of class Event|ApyKey object's Event|-|Relationship to Event|
 
-![pyreverse generated class diagram from models.py](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/models.png)
+![Database Schema](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/database-schema.png)
+
+ONLY FOR ILLUSTRATION PURPOSES: pyreverse-generated (faulty) class diagram from database definition models.py
+![pyreverse generated (faulty) class diagram from models.py](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/models.png)
 
 ---
 
