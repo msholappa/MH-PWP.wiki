@@ -137,8 +137,9 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+It was agreed with Ivan, that API-testing is enough (no need to test database model or utility functions separately).
 
+I must admit, that I tested the API so much with the hypermedia based client and web-browswer, that the tests implemented in folder /sportbet-app/tests/ did not reveal very much new errors ;-)
 ---
 
 ## REST conformance
