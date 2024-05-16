@@ -168,9 +168,6 @@ ONLY FOR ILLUSTRATION PURPOSES: pyreverse-generated (faulty) class diagram from 
 
 ---
 
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
-
----
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
