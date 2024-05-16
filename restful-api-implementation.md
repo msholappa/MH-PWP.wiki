@@ -157,7 +157,12 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+API REST principles:
+<ol>
+<li><strong>Addressability.</strong> Every resource has its own URL, which is used to access only that resource representation.</li>
+<li><strong>Uniform Interface.</strong> URI standard is used to identify resources. HTTP-standard is used for communication (GET, POST, PUT, DELETE). So operations are defined with URI and HTTP methods. Schemas (JSON) and hypertext are used for describing the messages as self-descriptive. In a nutshell, server responses announce available actions and resources in addition to the data itself.</li>
+<li><strong>Stateless.</strong> Each operation requested by API-client is isolated, not requiring any state machine in client or server. In other words,  the requests do not depend on each other in any way.</li>
+</ol>
 
 ---
 
