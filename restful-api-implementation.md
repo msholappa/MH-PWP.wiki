@@ -198,7 +198,6 @@ URL-converters are used in the API for the following URL-parameters:
 <li>Game. Convert between game number string and database Game object (attribute Game::game_nbr).</li>
 </ul>
 No other parameters are used in this API.
----
 
 ### Schema Validation
 
