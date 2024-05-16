@@ -116,7 +116,11 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
+A client of the API can provide a human user with an interface to input his/her bets and see the betting status.
 
+The client could be fully automated utilizing hypermedia content that API provides. In this way the client would simply show the possible choices for the human user, which are determined and possibly dynamically updated by the API, without any need to change the client software.
+
+The client may have a graphical user interface (GUI) or can be a very simple text based console application.
 
 ## Related work
 <details>
