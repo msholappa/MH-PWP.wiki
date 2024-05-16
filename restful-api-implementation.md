@@ -255,9 +255,10 @@ In real API implementation ADMIN would have its own key, and event members own k
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|API resources|Mikko Holappa|20h| 
+|API testing|Mikko Holappa|10h| 
+|URL converters|Mikko Holappa|1h| 
+|Schema validation|Mikko Holappa|3h|
+|Authentication|Mikko Holappa|2h| 
 
 
