@@ -139,7 +139,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 It was agreed with Ivan, that API-testing is enough (no need to test database model or utility functions separately).
 
-I must admit, that I tested the API so much with the hypermedia based client and web-browswer, that the tests implemented in folder /sportbet-app/tests/ did not reveal very much new errors ;-)
+I must admit, that I tested the API so much with the hypermedia based client and web-browswer, that the tests implemented in folder /sportbet-app/tests/ did not reveal very much new errors.
 ---
 
 ## REST conformance
