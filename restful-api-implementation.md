@@ -212,7 +212,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Database model classes Event, Member, Game and Bet have schema validation function "json_schema()". They are used to guarantee, that 1) all the required parameters are given, and 2) the parameters are of correct type (string or integer).
 
 ---
 
@@ -229,7 +229,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+No caching is currently used in this API implementation.
 
 ---
 
@@ -246,7 +246,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Currently all resources' all methods require Sportbet-Api-Key in request header. This single key is generated during database population, and used by client software. Reservation is also made for a separate ADMIN-key, but not currently used.
+
+In real API implementation ADMIN would have its own key, and event members own keys. This is left as future improvement, now a single API-key for all API-users is considered enough.
 
 ---
 
