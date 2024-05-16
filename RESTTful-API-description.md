@@ -144,14 +144,21 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
+I could not find any API having the same functionality my API has. But one API that resembles this API's idea at least in reading event game data can be found from https://rapidapi.com/api-sports/api/api-football
+
+It seems to be targeted only for paying API-customers (web application developers) to build apps around football events and their comprehensive statistics.
+
+This API provides the customers mainly with GET-method based resources, only reading the statistics data from the API. The functionality visible only for the author of the API-service may be based on CRUD, RPC, hypermedia or traditional web-site service development. 
+
 ---
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|API resource/URL design|Mikko Holappa|4h|
+|API/resource implementation|Mikko Holappa|16h|
+|Database design|Mikko Holappa|2h| 
+|Database implmentation|Mikko Holappa|10h| 
+|Testing|Mikko Holappa|10h| 
+|Documentation|Mikko Holappa|6h| 
