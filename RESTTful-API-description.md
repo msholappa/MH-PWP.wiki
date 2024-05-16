@@ -142,7 +142,5 @@ This API provides the customers mainly with GET-method based resources, only rea
 |:------: |:----------:|:----------------:|
 |API resource/URL design|Mikko Holappa|4h|
 |API/resource implementation|Mikko Holappa|16h|
-|Database design|Mikko Holappa|2h| 
-|Database implmentation|Mikko Holappa|10h| 
-|Testing|Mikko Holappa|10h| 
-|Documentation|Mikko Holappa|6h| 
+|API Testing|Mikko Holappa|10h| 
+|API Documentation|Mikko Holappa|6h| 
