@@ -101,9 +101,6 @@ NOTE: url-prefix "/api is omitted here for clarity reasons.
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
-
----
 
 ### RESTful API testing
 <details>
