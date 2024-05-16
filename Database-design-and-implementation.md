@@ -77,16 +77,16 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+Table Event
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|Unique database id|Internal database ID for the event row|Primary key, Unique|-| 
+|name|string|Any printable string|Event's unique name in the system|Unique|-| 
+|games|object list|Objects of class Game|All Game objects in the event|-|-|
+|members|object list|Objects of class Member|All Member objects in the event|-|-| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+![pyreverse generated class diagram from models.py](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/models.png)
 
 ---
 
