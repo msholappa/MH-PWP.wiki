@@ -94,6 +94,11 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: *Write your text here and draw the diagram*
 
 ---
+Main concepts of the API are events, members, games, bets and betting status. Each of these can be viewed by the API users, and some can be modified by privileged users.
+
+Admin can create events with the event games, and add members to the events, as well as inputting actual goal results for the games. Other event memnbers can give their bets for the event games, and follow the status of the betting (member points).
+
+![API main concepts diagram](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/API-main-concepts.png)
 
 ## API uses
 <details>
