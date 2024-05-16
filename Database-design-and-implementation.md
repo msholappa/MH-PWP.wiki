@@ -110,6 +110,18 @@ Table Game
 |event|object|Object of class Event|Event that member belongs to|-|Relationship to member event| 
 |bets|object list|Objects of class Bet|All Bet objects of the game|-|Relationship to game bets|
 
+Table Bet
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|Unique database id|Internal database ID for the bet row|Primary key, Unique|-| 
+|game_id|integer|Database ID of the bet's game|Foreign key to game database row|Foreign key|Game row|
+|member_id|integer|Database ID of the bet's member|Foreign key to member database row|Foreign key|Member row|
+|home_goals|integer|Zero or positive number|Member bet's home team's goals|-|-|
+|guest_goals|integer|Zero or positive number|Member bet's guest team's goals|-|-|
+|member|object|Object of class Member|Member that bet belongs to|-|Relationship to bet's member| 
+|game|object list|Object of class Game|Bet object's game|-|Relationship to bet game|
+
 ![pyreverse generated class diagram from models.py](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/models.png)
 
 ---
