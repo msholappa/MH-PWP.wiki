@@ -51,7 +51,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 </details>
 
 ---
-NOTE: url-prefix "/api is omitted here for clarity reasons.
+NOTE: url-prefix "/api (entry point is "/api/") is omitted here for clarity reasons.
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
