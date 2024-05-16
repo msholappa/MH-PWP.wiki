@@ -122,6 +122,8 @@ The client could be fully automated utilizing hypermedia content that API provid
 
 The client may have a graphical user interface (GUI) or can be a very simple text based console application.
 
+Another client could provide the admin-interface for accessing the functionality allowed only for the admin. A separate security (login) mechanism is needed for differentiating admin-user and normal users.
+
 ## Related work
 <details>
 <summary>
