@@ -81,18 +81,18 @@ Table Event
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique database id|Internal database ID for the event row|Primary key, Unique|-| 
+|id|integer|Unique database id|Internal database ID for the Event row|Primary key, Unique|-| 
 |name|string|Any printable string|Event's unique name in the system|Unique|-| 
-|games|object list|Objects of class Game|All Game objects in the event|-|Relationship to event ames|
+|games|object list|Objects of class Game|All Game objects in the event|-|Relationship to event games|
 |members|object list|Objects of class Member|All Member objects in the event|-|Relationship to event members| 
 
 Table Member
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique database id|Internal database ID for the member row|Primary key, Unique|-| 
+|id|integer|Unique database id|Internal database ID for the Member row|Primary key, Unique|-| 
 |nickname|string|Any printable string|Member's unique name in the event|Unique|-|
-|event_id|integer|Database ID of the game's event|Foreign key to event database row|Foreign key|Event row|
+|event_id|integer|Database ID of the game's event|Foreign key to Event database row|Foreign key|Event row|
 |bets|object list|Objects of class Bet|All Bet objects of the member|-|Relationship to member bets|
 |event|object|Object of class Event|Event that member belongs to|-|Relationship to member event| 
 
@@ -100,8 +100,8 @@ Table Game
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique database id|Internal database ID for the game row|Primary key, Unique|-| 
-|event_id|integer|Database ID of the game's event|Foreign key to event database row|Foreign key|Event row|
+|id|integer|Unique database id|Internal database ID for the Game row|Primary key, Unique|-| 
+|event_id|integer|Database ID of the game's event|Foreign key to Event database row|Foreign key|Event row|
 |game_nbr|string|May be number or other text|Game's unique number in the event|Unique|-|
 |home_team|string|Any printable string|Game's home team's name|-|-|
 |guest_team|string|Any printable string|Game's guest team's name|-|-|
@@ -115,12 +115,21 @@ Table Bet
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|Unique database id|Internal database ID for the bet row|Primary key, Unique|-| 
-|game_id|integer|Database ID of the bet's game|Foreign key to game database row|Foreign key|Game row|
-|member_id|integer|Database ID of the bet's member|Foreign key to member database row|Foreign key|Member row|
+|game_id|integer|Database ID of the bet's game|Foreign key to Game database row|Foreign key|Game row|
+|member_id|integer|Database ID of the bet's member|Foreign key to Member database row|Foreign key|Member row|
 |home_goals|integer|Zero or positive number|Member bet's home team's goals|-|-|
 |guest_goals|integer|Zero or positive number|Member bet's guest team's goals|-|-|
 |member|object|Object of class Member|Member that bet belongs to|-|Relationship to bet's member| 
 |game|object list|Object of class Game|Bet object's game|-|Relationship to bet game|
+
+Table ApiKey
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|key|integer|Unique database id|Internal database ID for the ApiKey row|Primary key, Unique|-| 
+|event_id|integer|Database ID of the ApiKey's event|Foreign key to Event database row|Foreign key|Event row|
+|admin|boolean|True or False|1 = admin-only-key, 0 =  normal key|-|-|
+|event|object|Object of class Event|ApyKey object's Event|-|Relationship to Event|
 
 ![pyreverse generated class diagram from models.py](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/models.png)
 
