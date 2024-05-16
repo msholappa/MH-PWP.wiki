@@ -191,7 +191,12 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+URL-converters are used in the API for the following URL-parameters
+<ul>
+<li>Event. Convert between event name string and database Event object (attribute Event::name).</li>
+<li>Member. Convert between member nickname string and database Member object (attribute Member::nickname).</li>
+<li>Game. Convert between game number string and database Game object (attribute Game::game_nbr).</li>
+</ul>
 
 ---
 
