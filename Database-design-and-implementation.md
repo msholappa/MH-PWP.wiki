@@ -83,8 +83,18 @@ Table Event
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|Unique database id|Internal database ID for the event row|Primary key, Unique|-| 
 |name|string|Any printable string|Event's unique name in the system|Unique|-| 
-|games|object list|Objects of class Game|All Game objects in the event|-|-|
-|members|object list|Objects of class Member|All Member objects in the event|-|-| 
+|games|object list|Objects of class Game|All Game objects in the event|-|Relationship to event ames|
+|members|object list|Objects of class Member|All Member objects in the event|-|Relationship to event members| 
+
+Table Member
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|Unique database id|Internal database ID for the member row|Primary key, Unique|-| 
+|nickname|string|Any printable string|Member's unique name in the event|Unique|-|
+|event_id|integer|Database ID of the game's event|Foreign key to event database row|Foreign key|Event row|
+|bets|object list|Objects of class Bet|All Bet objects of the member|-|Relationship to member bets|
+|event|object|Object of class Event|Event that member belongs to|-|Relationship to member event| 
 
 ![pyreverse generated class diagram from models.py](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/models.png)
 
