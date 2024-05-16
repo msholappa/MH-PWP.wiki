@@ -175,8 +175,5 @@ ONLY FOR ILLUSTRATION PURPOSES: pyreverse-generated (faulty) class diagram from 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design|Mikko Holappa|2h| 
+|Dataabse implemenation|Mikko Holappa|10h| 
