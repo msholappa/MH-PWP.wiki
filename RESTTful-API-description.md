@@ -59,10 +59,6 @@ A really short version of an overview for the RESTful Web API could be:
 </details>
 
 ---
-
-:pencil2: *Write your description here*
-
----
 A betting API enabling teamsports-event betting members to give their bets (guesses) for the goals of the games in the event. Admin-user inputs the event, members, games and game results to the system. API provides event members with resources for betting and seeing betting status (members ordered by the points they get from their bets vs. actual game results). Member with the highest betting points at the end of the event (after the last game) wins the betting.
 
 This API could be part of a big teamsports ecosystem, where multiple events and communities may co-exist at the same time. Event members may participate in multiple events, and the ecosystem may provide functionality to combine multiple this API's implemenation instances, as well as global result service both for this API and event members.
@@ -90,10 +86,6 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-
-:pencil2: *Write your text here and draw the diagram*
-
----
 Main concepts of the API are events, members, games, bets and betting status. Each of these can be viewed by the API users, and some can be modified by privileged users.
 
 Admin can create events with the event games, and add members to the events, as well as inputting actual goal results for the games. Other event memnbers can give their bets for the event games, and follow the status of the betting (member points).
@@ -113,9 +105,6 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
-
-:pencil2: *Write your text here*
-
 A client of the API can provide a human user with an interface to input his/her bets and see the betting status.
 
 The client could be fully automated utilizing hypermedia content that API provides. In this way the client would simply show the possible choices for the human user, which are determined and possibly dynamically updated by the API, without any need to change the client software.
@@ -139,11 +128,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-
-
-
-:pencil2: *Write your text here*
-
 I could not find any API having the same functionality my API has. But one API that resembles this API's idea at least in reading event game data can be found from https://rapidapi.com/api-sports/api/api-football
 
 It seems to be targeted only for paying API-customers (web application developers) to build apps around football events and their comprehensive statistics.
