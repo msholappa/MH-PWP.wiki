@@ -54,10 +54,21 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
+NOTE: url-prefix "/api is omitted here for clarity reasons.
+
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|Events|/events/|Get all events in the system|GET|EventCollection|
+|Event|/events/{event}/|Get single event|GET|EventItem|
+|Members|/{event}/members/|Get and add members in the event|GET, POST|MemberCollection|
+|Member|/{event}/members/{member}/|Get or delete single member|GET, DELETE|MemberItem|
+|Games|/{event}/games/|Get and add games in the event|GET, POST|GameCollection|
+|Game|/{event}/games/{game}/|Get, update and delete single game|GET, PUT, DELETE|GameItem|
+|All bets|/{event}/bets/|Get all bets in the event|GET|BetsAll|
+|Game bets|/{event}/bets/game/{game}/|Get all bets for the game|GET|BetsAll|
+|Member bets|/{event}/bets/{member}/|Get all bets for the member|GET, POST, PUT|BetsMember|
+|Bet status all|/{event}/betstatus/|All members betting status in the event|GET|BetStatus|
+|Bet status member|/{event}/betstatus/{member}/|Single member betting status in the event|GET|BetStatus|
 
 ---
 
