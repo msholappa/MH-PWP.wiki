@@ -63,7 +63,9 @@ A really short version of an overview for the RESTful Web API could be:
 :pencil2: *Write your description here*
 
 ---
+A betting API enabling teamsports-event betting members to give their bets (guesses) for the goals of the games in the event. Admin-user inputs the event, members, games and game results to the system. API provides event members with resources for betting and seeing betting status (members ordered by the points they get from their bets vs. actual game results). Member with the highest betting points at the end of the event (after the last game) wins the betting.
 
+This API could be part of a big teamsports ecosystem, where multiple events and communities may co-exist at the same time. Event members may participate in multiple events, and the ecosystem may provide functionality to combine multiple this API's implemenation instances, as well as global result service both for this API and event members.
 
 ## Main concepts and relations
 <details>
