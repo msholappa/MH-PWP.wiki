@@ -97,7 +97,7 @@ For all resources you must cover:
 ---
 Resources are fully documented in /sportbet-app/sportbet/doc/sportbet.yml: [API documentation](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/sportbet.yml)
 
-The documentation can be viewed via API path /apidocs/, or with online tools like [SwaggerEditor](https://editor-next.swagger.io/)
+The documentation can be viewed via API path /apidocs/, or with online tools like [SwaggerEditor](https://editor-next.swagger.io/), just copy-paste the file sportbet.yml to the editor.
 
 ---
 
