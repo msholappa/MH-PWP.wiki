@@ -114,9 +114,14 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 </details>
 
 ---
-
-:pencil2: <em>Write your text here </em>
-
+MASON was chosen as the API mediatype. First of all, base code was presented in the course excercises, and was easy to modify/adapt to API needs. Generally it has e.g the following advantages:
+<ol>
+<li>Enables building of standardized hypermedia enabled services</li>
+<li>Easy to adopt in various API needs</li>
+<li>Is completely based on JSON and integrates easily with JSON-based frameworks and ecosystems</li>
+<li>Enables generic and fully automated clients to discover all features of the API</li>
+<li>Has standardized error handling</li>
+</ol>
 
 ---
 
