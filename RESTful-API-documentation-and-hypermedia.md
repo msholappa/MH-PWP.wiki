@@ -61,8 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 </details>
 
 ---
-
-:pencil2: *Draw here your state machine diagram*
+![API state diagram](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/static/link-relations/link-relations.png)
 
 ---
 
