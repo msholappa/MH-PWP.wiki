@@ -118,7 +118,6 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 Client GUI layout is not relevant for a console-based client program. Screen captures for some use case flows are given below.
----
 
 ### Screen workflow
 
