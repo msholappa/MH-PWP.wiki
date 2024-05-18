@@ -243,8 +243,6 @@ Auxiliary service not implemented in this project.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Client design|Mikko Holappa|4h| 
+|Client implementation|Mikko Holappa|15h| 
+|Client testing|Mikko Holappa|4h|
