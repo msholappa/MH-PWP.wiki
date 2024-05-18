@@ -135,7 +135,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+Below are some example screen flows when using the client program.
+
+![Client Screen Flow](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/doc/client-screen-flow.png)
 
 ## Client implementation
 
