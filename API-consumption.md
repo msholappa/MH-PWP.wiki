@@ -169,11 +169,7 @@ Below are some example screen flows when using the client program.
 </details>
 
 ---
-
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-
----
-
+Screenshots of the client are shown in the previous chapter.
 
 # Auxiliary Service
 
@@ -194,9 +190,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
-
----
+Auxiliary service not implemented in this project.
 
 ### Functional requirements
 
@@ -213,10 +207,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 </details>
 
 ---
+Auxiliary service not implemented in this project.
 
-:pencil2: *Put your diagram here*
-
----
 ## Auxiliary service implementation
 
 <details>
@@ -245,10 +237,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 </bloquote>
 
 </details>
-
----
-
-:pencil2: *Do not need to write anything here. Implement your service*
 
 ---
 
