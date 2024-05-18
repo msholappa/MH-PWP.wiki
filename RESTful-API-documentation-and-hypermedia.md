@@ -128,7 +128,6 @@ MASON was chosen as the API mediatype. First of all, base code was presented in 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|State diagram|Mikko Holappa|3h| 
+|YML-documentation|Mikko Holappa|5h| 
+|Hypermedia implmenetations|Mikko Holappa|20h|
