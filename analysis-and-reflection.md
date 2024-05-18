@@ -52,12 +52,14 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
+<ol>
+<li>Multiple events at the same time (only single event now because doing the whole project myself alone).</li>
+<li>ADMIN-key for admin actions (now a single API-key supported, but also admin-API-key database-model available).</li>
+<li>Login mechanism for members (now a single API-key supported)</li>
+<li>Member data enhancements (now only nickname required)</li>
+<li>Same member account for multiple events (now members are event-specific)</li>
+</ol>
 
-
-
-:pencil2: *Write here your text*
-
----
 
 ## Lessons learnt
 <details>
