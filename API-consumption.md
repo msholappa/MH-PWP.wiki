@@ -87,10 +87,18 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
+Use cases are not static, they are dynamic. API can change its functionality and relationships between resources without any changes needed in the client. Current state diagram of the API can be found from [link-relations description](https://github.com/msholappa/MH-PWP/blob/main/sportbet-app/sportbet/static/link-relations/link-relations.png).
 
+Basic use cases are given below. Some screen capture examples are shown later on this page.
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
-
+|**Use case** | **Description**|**More info**|
+|:------: |:----------:|:----------------:|
+|List events|List all events in the system|Currently one event supported.| 
+|Select event|Select one event for further information|Further actions performd in this event contentx.| 
+|List members|List all members (users, betters) in the event|Futher use cases are adding or deleting a member.| 
+|List games|List all games in the event|Further use cases are adding, updating or deleting a game.|
+|List bets|List bets in the event|Depending on the context (previous action) all event bets, only single member bets, or only single game bets are shown.|
+|Show bet status|Show betting status i.e all the event members (betters) ordered by their betting points|Further use case is showing single member bet status (points for individual games).| 
 ---
 
 
