@@ -130,4 +130,4 @@ MASON was chosen as the API mediatype. First of all, base code was presented in 
 |:------: |:----------:|:----------------:|
 |State diagram|Mikko Holappa|3h| 
 |YML-documentation|Mikko Holappa|5h| 
-|Hypermedia implmenetations|Mikko Holappa|20h|
+|Hypermedia implementations|Mikko Holappa|20h|
