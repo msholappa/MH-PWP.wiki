@@ -59,7 +59,16 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client is a fully automated hypermedia-based command-line python application.
+
+Below is the functionality of the client:
+<ol>
+<li>Go to API entry-point ("/api/")</li>
+<li>List available actions/resources for the user (hypermedia controls)</li>
+<li>Get the selected action from the user</li>
+<li>Go to the URL of the selected action</li>
+<li>Repeat steps 2-4 until the user stops the client program</li>
+</ol>
 
 ---
 
