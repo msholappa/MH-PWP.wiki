@@ -99,6 +99,10 @@ Decision for exact way of using URL-parameters (in path) or query variables (end
 
 Personally however I felt, that the most challenging part was to familiarize myself with the versatile tools, environments and processes applied in this course. It is possibly due to the fact, that I have been working with so different environments and tools earlier. But this was exactly the reason I wanted to do this course and project.
 
+Honestly I underestimated the work effort required for all the course parts (materials, videos, different tools especially...). The coding itself was finally quite straightforward, when the environments and tools were installed and configured.
+
+In a nutshell, I appreciate this course, it is very actual currently in real web-development in real life.
+
 ## Comments about the course
 <details>
 <summary>
